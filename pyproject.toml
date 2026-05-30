@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "routie"
+version = "0.1.0"
+description = "A production-grade, colorful Python Task Scheduler CLI for Windows"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "typer>=0.12.0",
+    "rich>=13.7.0",
+    "apscheduler>=3.10.4",
+    "pydantic>=2.7.0",
+    "psutil>=5.9.8",
+    "pyfiglet>=1.0.2",
+    "python-dotenv>=1.0.1",
+    "watchdog>=4.0.0",
+    "fastapi>=0.110.0",
+    "uvicorn>=0.29.0",
+    "requests>=2.31.0",
+]
+
+[project.scripts]
+routie = "routine_cli.cli:app"
+routine = "routine_cli.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["routine_cli*"]

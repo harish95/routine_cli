@@ -1,0 +1,120 @@
+# Python Task Scheduler CLI for Windows
+
+## Project Vision
+
+Build a **production-grade**, **beautiful**, and **colorful** Python-based Task Scheduler CLI application for Windows.
+
+The application should feel like a modern DevOps automation utility with:
+- Interactive terminal UI
+- Live dashboards
+- Colorful components
+- Smooth command experience
+- Persistent task management
+- Monitoring and logging capabilities
+
+The scheduler should support:
+- Python scripts
+- Batch files
+- PowerShell scripts
+- EXE execution
+- Shell commands
+- File automation workflows
+
+---
+
+# Tech Stack
+
+## Core Technologies
+
+| Purpose | Technology |
+|---|---|
+| Language | Python 3.12+ |
+| CLI Framework | Typer / Click |
+| Terminal UI | Rich |
+| Scheduler Engine | APScheduler |
+| Database | SQLite |
+| Validation | Pydantic |
+| Monitoring | psutil |
+| Banner UI | pyfiglet |
+| Environment Config | python-dotenv |
+| File Watcher (Optional) | watchdog |
+
+---
+
+# Core Objective
+
+Create a visually stunning terminal-based automation system that can:
+
+- Schedule recurring jobs
+- Execute one-time tasks
+- Monitor running jobs
+- Store execution history
+- Retry failed tasks
+- Manage logs
+- Export/import schedules
+- Display live dashboards
+- Provide an excellent CLI experience
+
+---
+
+# Core Features
+
+---
+
+## 1. Interactive CLI Dashboard
+
+### Requirements
+
+Create a beautiful terminal dashboard using Rich.
+
+### Dashboard Components
+
+- Startup banner using `pyfiglet`
+- Gradient color themes
+- Live clock
+- System monitoring widgets
+- Recent logs panel
+- Running jobs panel
+- Progress bars
+- Execution summaries
+
+### Dashboard Metrics
+
+Display:
+- Total Tasks
+- Running Tasks
+- Failed Tasks
+- Paused Tasks
+- Upcoming Executions
+- CPU Usage
+- RAM Usage
+
+### Rich Components to Use
+
+- `Panel`
+- `Table`
+- `Layout`
+- `Live`
+- `Progress`
+- `Tree`
+- `Columns`
+- `Status`
+- `Spinner`
+
+---
+
+## 2. Task Scheduling
+
+### Supported Scheduling Types
+
+- One-time jobs
+- Daily jobs
+- Weekly jobs
+- Monthly jobs
+- Interval jobs
+- Cron-based jobs
+
+### Example Commands
+
+```bash
+scheduler add --name "Backup" --cmd "python backup.py" --cron "0 9 * * *"
